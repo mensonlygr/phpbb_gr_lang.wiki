@@ -26,4 +26,9 @@ In the array I find the key BOTS with the value "Manage bots"
 I try to find the same key in the el folder
 
      grep -r BOTS ../../el/*
-     el/acp/bots.php:	'BOTS'				=> 'Διαχείριση bots', 
+     el/acp/bots.php:	'BOTS'				=> 'Διαχείριση bots',
+
+And we see I've got results.
+All I do now is I copy the Hellenic translation and paste it to the original one on en.
+
+If there are no results Then I add my own translation. 
