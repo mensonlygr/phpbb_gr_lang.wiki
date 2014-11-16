@@ -20,8 +20,10 @@ I edit the file en/acp/bots.php
      vim en/acp/bots.php
 
 In the array I find the key BOTS with the value "Manage bots"
-    'BOTS'                          => 'Manage bots',
+
+     'BOTS'                          => 'Manage bots',
 
 I try to find the same key in the el folder
-    grep -r BOTS ../../el/*
-    el/acp/bots.php:	'BOTS'				=> 'Διαχείριση bots', 
+
+     grep -r BOTS ../../el/*
+     el/acp/bots.php:	'BOTS'				=> 'Διαχείριση bots', 
