@@ -5,6 +5,7 @@ Files that have been translated:
 - acp/attachments.php
 - acp/profile.php
 - acp/permissions.php
+- acp/posting.php
 
 Files that I will try to translate in the following days:
 
