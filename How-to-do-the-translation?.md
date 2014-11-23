@@ -31,8 +31,8 @@
 
 Αν δεν υπάρχουν αποτελέσματα Τότε προσθέτω τη δική μου μετάφραση.
 
-** Μην ξεχνάτε να επεξεργάζεστε την κεφαλίδα του αρχείου σύμφωνα με τους κανόνες του phpbb
-Να ενημερώνετε το όνομα του αρχείου και το copyright **
+**Μην ξεχνάτε να επεξεργάζεστε την κεφαλίδα του αρχείου σύμφωνα με τους κανόνες του phpbb
+Να ενημερώνετε το όνομα του αρχείου και το copyright**
 
 ## English/Αγγλικά ##
 
@@ -72,5 +72,5 @@ All I do now is I copy the Hellenic translation and paste it to the original one
 If there are no results Then I add my own translation. 
 
 
-** Do not forget to update the header of each file according to the rules of phpbb
-Update the name of the file and copyright **
+**Do not forget to update the header of each file according to the rules of phpbb
+Update the name of the file and copyright**
