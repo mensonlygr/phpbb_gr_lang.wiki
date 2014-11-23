@@ -1,3 +1,5 @@
+## Ελληνικά/Greek ##
+
 Πρώτα απ' όλα σας προτείνω να διαβάσετε αυτό ... https://area51.phpbb.com/docs/30x/coding-guidelines.html#translation
 
 Ας υποθέσουμε ότι το έχετε διαβάσει ...
@@ -18,12 +20,12 @@
 
 Στο array βρίσκω το κλειδί BOTS με την τιμή "Διαχείριση bots"
 
-  «Bots '=>'Manage bots',
+     'Bots' => 'Manage bots',
 
 Προσπαθώ να βρω το ίδιο κλειδί στο φάκελο el
 
-  grep -r BOTS ../../el/*
-  el/acp/bots.php: 'bots'=> 'Διαχείριση bots',
+      grep -r BOTS ../../el/*
+      el/acp/bots.php: 'bots'=> 'Διαχείριση bots',
 
 Και βλέπουμε πως έχουμε αποτελέσματα. Το μόνο που κάνω τώρα είναι να αντιγράψω την Ελληνική μετάφραση και να την βάλω στο αρχικό πρότυπο ΕΝ.
 
@@ -31,7 +33,7 @@
 
 
 
-
+## English/Αγγλικά ##
 
 First of all I strongly suggest you to read this...
 https://area51.phpbb.com/docs/30x/coding-guidelines.html#translation
