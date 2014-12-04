@@ -6,7 +6,8 @@ Files that have been translated:
 - acp/profile.php
 - acp/permissions.php
 - acp/posting.php
+- acp/permissions_phpbb.php
 
 Files that I will try to translate in the following days:
 
-- acp/permissions_phpbb.php
+- acp/mcp.php
