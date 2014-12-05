@@ -7,7 +7,10 @@ Files that have been translated:
 - acp/permissions.php
 - acp/posting.php
 - acp/permissions_phpbb.php
+- viewtopic.php
+- viewforum.php
 
-Files that I will try to translate in the following days:
+Files that are being translated:
 
 - acp/mcp.php
+- ucp.php
