@@ -12,5 +12,5 @@ Files that have been translated:
 
 Files that are being translated:
 
-- en/acp/mcp.php
+- en/mcp.php
 - el/ucp.php
