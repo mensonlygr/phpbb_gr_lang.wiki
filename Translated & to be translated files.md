@@ -9,8 +9,10 @@ Files that have been translated:
 - en/acp/permissions_phpbb.php
 - el/viewtopic.php
 - el/viewforum.php
+- el/ucp.php
+- el/search.php
 
 Files that are being translated:
 
 - en/mcp.php
-- el/ucp.php
+- el/posting.php
