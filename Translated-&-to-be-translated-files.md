@@ -7,6 +7,7 @@ Files that have been translated:
 - en/acp/permissions.php
 - en/acp/posting.php
 - en/acp/permissions_phpbb.php
+- en/acp/users.php
 - el/viewtopic.php
 - el/viewforum.php
 - el/ucp.php
